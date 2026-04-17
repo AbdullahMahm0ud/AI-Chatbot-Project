@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+
+        const button = <button>Click</button>;
+        const para = <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Soluta atque doloremque eius cupiditate tempora aut, tempore sapiente quae voluptatem maiores a veniam quaerat quibusdam laboriosam expedita doloribus harum omnis et.</p>
+        const div = (
+                <div>
+                    <button>Click</button>;
+                    <p>Simple Paragraph</p>
+                </div>
+            )
+
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(div);
+
+    </script>
+  </body>
+</html>

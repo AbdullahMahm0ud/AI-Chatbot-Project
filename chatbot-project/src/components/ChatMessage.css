@@ -1,0 +1,23 @@
+.chat-msg-user{
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.chat-msg-bot{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.chat-msg-text{
+  background-color: rgb(238, 238, 238);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 10px 20px;
+  max-width: 300px;
+}
+
+.chat-msg-profile{
+  width: 50px;
+}
